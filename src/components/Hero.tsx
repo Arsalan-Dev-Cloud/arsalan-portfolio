@@ -82,7 +82,7 @@ function Hero() {
           </Link>
 
           <a
-            href="/resume/Shaikh-Arsalan-Resume.pdf"
+            href="/resume/Shaikh-Mohammad-Arsalan-Resume.pdf"
             className="btn secondary-btn"
             target="_blank"
             rel="noreferrer"
